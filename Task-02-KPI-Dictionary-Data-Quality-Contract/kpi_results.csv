@@ -1,0 +1,12 @@
+KPI,Value,Unit
+Total Orders,4.0,orders
+Total Units Sold,8.0,units
+Gross Sales,7792.0,INR
+Discount Amount,729.35,INR
+Net Sales,7062.65,INR
+Average Order Value,1765.6625,INR/order
+Paid Revenue,4514.35,INR
+Payment Success Rate,100.0,%
+Refund Rate,25.0,%
+Refunded Revenue,2548.3,INR
+Discount Rate,9.360241273100618,%

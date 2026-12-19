@@ -1,0 +1,2 @@
+order_id,order_date,customer_segment,city,category,quantity,unit_price,discount_pct,payment_status,source_row,disposition,reason
+RT-1004,2026-01-07,Professional,Hyderabad,Learning Kit,3,799,5,Paid,6,Duplicate_Exact,Exact duplicate; first occurrence retained.

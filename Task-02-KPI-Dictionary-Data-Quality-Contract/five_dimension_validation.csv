@@ -1,0 +1,6 @@
+Dimension,Passed,Denominator,Pass Rate (%),Warn,Block,Status
+Completeness,8,11,72.7,95.0,90.0,Block
+Uniqueness,11,12,91.7,99.5,99.0,Block
+Validity,7,11,63.6,99.0,97.0,Block
+Consistency,9,11,81.8,99.0,97.0,Block
+Freshness,,,,1.0,3.0,Block

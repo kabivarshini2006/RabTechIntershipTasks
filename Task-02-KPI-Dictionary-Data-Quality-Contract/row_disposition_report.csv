@@ -1,0 +1,13 @@
+order_id,source_row,disposition,reason
+RT-1001,2,Clean,No issues
+RT-1002,3,Quarantined,Ambiguous slash-formatted date
+RT-1003,4,Quarantined,Missing discount_pct
+RT-1004,5,Clean,No issues
+RT-1004,6,Duplicate_Exact,Exact duplicate; first occurrence retained.
+RT-1005,7,Quarantined,Missing city
+RT-1006,8,Quarantined,Invalid date value; Quantity must be a positive whole number
+RT-1007,9,Quarantined,Discount must be between 0 and 100
+RT-1008,10,Quarantined,Quantity is not numeric
+RT-1009,11,Clean,No issues
+RT-1010,12,Clean,No issues
+RT-1011,13,Quarantined,Missing order_date
